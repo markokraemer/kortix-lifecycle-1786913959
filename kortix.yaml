@@ -1,0 +1,6 @@
+kortix_version: 2
+project:
+  name: undefined
+default_agent: kortix
+agents:
+  kortix: {}
